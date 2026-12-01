@@ -1,2 +1,2 @@
-# Lu-Ruiqi.github.io
+# Lu-Ruiqi
 This is my personal website.
