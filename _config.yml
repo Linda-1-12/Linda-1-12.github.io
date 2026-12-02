@@ -14,10 +14,10 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: Lu Ruiqi
-email: u3626464@conneauthct.hku.hk
+email: u3626464@connect.hku.hk
 description: >- 
-Welcome to Ruiqi Lu's academic portfolio. This site showcases my research in corporate finance, focusing on patent valuation, market pricing efficiency, and industry heterogeneity.
-github_username: Linda-1-12
+  Welcome to Ruiqi Lu's academic portfolio. This site showcases my research in corporate finance, focusing on patent valuation, market pricing efficiency, and industry heterogeneity.
+github_username: Lu Ruiqi
 minimal_mistakes_skin: default
 search: true
 
@@ -64,13 +64,13 @@ author:
       url: "https://"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/"
+      url: "https://github.com/Lu Ruiqi"
 
 footer:
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/"
+      url: "https://github.com/Lu Ruiqi"
       
 defaults:
   # _posts
