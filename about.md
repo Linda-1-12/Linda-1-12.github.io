@@ -3,7 +3,7 @@ permalink: /about/
 title: "About"
 ---
 
-Hello! I am Lu Ruiqi, an Accounting student at The University of Hong Kong (HKU). 
+Hello! I am Lu Ruiqi, an Accounting and Finance student at The University of Hong Kong (HKU). 
 
 I am passionate about data analytics and its applications in the accounting and finance industries. Through my coursework, I have gained hands-on experience in data cleaning, regression analysis, and building predictive models using R.
 
