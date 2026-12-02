@@ -57,7 +57,7 @@ plugins:
 author:
   name   : "Lu Ruiqi"
   avatar : "my-photo.jpg"
-  bio    : "Accounting student at HKU. Research interests: corporate innovation, patent valuation, asset pricing."
+  bio    : "Accounting and Finance student at HKU. Research interests in: corporate innovation, patent valuation, asset pricing."
   links:
     - label: "Website"
       icon: "fas fa-fw fa-link"
