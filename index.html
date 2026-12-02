@@ -1,7 +1,68 @@
 ---
-# You don't need to edit this file, it's empty on purpose.
-# Edit theme's home layout instead if you wanna make some changes
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
+---
+layout: single
 author_profile: true
+---
+
+<style>
+  .resume-container { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #333; }
+  .intro h1 { font-size: 2.5em; margin-bottom: 0.2em; font-weight: 700; }
+  .intro p { font-size: 1.1em; color: #555; line-height: 1.6; margin-bottom: 1em; }
+  .tags { margin-bottom: 2em; }
+  .tag { display: inline-block; background-color: #f1f5f9; color: #3b82f6; padding: 6px 14px; border-radius: 20px; font-size: 0.9em; font-weight: 500; margin-right: 8px; margin-bottom: 8px; }
+  .section-title { font-size: 1.1em; font-weight: 700; color: #64748b; letter-spacing: 1px; text-transform: uppercase; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; margin-top: 2em; margin-bottom: 1em; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+  .card h3 { margin-top: 0; font-size: 1.3em; font-weight: 700; color: #0f172a; }
+  .card p { font-size: 1em; color: #475569; line-height: 1.6; }
+  .card .finding { font-weight: 600; color: #0f172a; margin-top: 10px; margin-bottom: 10px; }
+  .card-links a { margin-right: 15px; font-weight: 500; color: #2563eb; text-decoration: none; }
+  .card-links a:hover { text-decoration: underline; }
+  .tag-small { display: inline-block; background-color: #f8fafc; color: #64748b; border: 1px solid #e2e8f0; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; margin-right: 6px; margin-bottom: 12px; }
+</style>
+
+<div class="resume-container">
+  <div class="intro">
+    <h1>Hi, I'm Lu Ruiqi.</h1>
+    <p>Final-year Accounting student at HKU. I use R, SQL, and data analytics to uncover insights in corporate innovation and financial markets.</p>
+    <div class="tags">
+      <span class="tag">Data Analytics</span>
+      <span class="tag">Corporate Finance</span>
+      <span class="tag">Asset Pricing</span>
+    </div>
+  </div>
+
+  <div class="section-title">Experience</div>
+  <div style="margin-bottom: 20px;">
+    <p style="margin: 0;"><strong>[Your Company], Summer Analyst</strong> <span style="float: right; color: #64748b;">June to August 2026</span></p>
+    <ul style="margin-top: 8px; color: #475569;">
+      <li>Built a dashboard that cut reporting time by [X]%.</li>
+      <li>Analysed [N]+ client records using data analytics procedures.</li>
+    </ul>
+  </div>
+
+  <div class="section-title">Projects</div>
+  
+  <div class="card">
+    <h3>Patent Quantity vs. Patent Influence: Delayed Market Pricing</h3>
+    <div>
+      <span class="tag-small">R</span>
+      <span class="tag-small">tidyverse</span>
+      <span class="tag-small">WRDS</span>
+      <span class="tag-small">OLS Regression</span>
+    </div>
+    <p>Do patent citations predict higher stock returns? I integrated US Patent, Compustat, and CRSP data to test investor underreaction in corporate innovation.</p>
+    <div class="finding">Finding: High-impact patents generate a multi-year return premium, particularly in the pharmaceutical industry.</div>
+    <div class="card-links">
+      <a href="https://linda-1-12.github.io/accounting-data-analysis/">Live report</a>
+      <a href="https://github.com/Linda-1-12/accounting-data-analysis">Code on GitHub</a>
+    </div>
+  </div>
+
+  <div class="section-title">Skills</div>
+  <p><strong>Data & coding:</strong> R (tidyverse, ggplot2, R Markdown), SQL, Git/GitHub</p>
+  <p><strong>Languages:</strong> English, Cantonese, Mandarin</p>
+
+  <div class="section-title">Contact</div>
+  <p>I'm looking for graduate roles starting in 2027. The fastest way to reach me is by email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+</div>
 ---
